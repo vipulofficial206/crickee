@@ -67,6 +67,3 @@ Crickee is a full-stack MERN application that brings the excitement of a live cr
 3. **Auction**: Enter the live auction room. Bid on players using your virtual budget.
 4. **Manage**: Go to "My Squad" and assign your Captain and Vice-Captain.
 5. **Win**: Watch real-world matches! Your squad earns points based on real performances. Check the leaderboard daily!
-
-## 📜 License
-MIT License
